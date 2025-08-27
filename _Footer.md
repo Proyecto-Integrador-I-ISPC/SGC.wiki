@@ -1,7 +1,7 @@
-ISPC - Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales
+                             ISPC - Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales
 
-MATERIA: **SISTEMAS DE GESTION DE CONTENIDOS**
+                                        MATERIA: **SISTEMAS DE GESTION DE CONTENIDOS**
 
-DOCENTE: Viviana GUILLEN
+                                              DOCENTE: Viviana GUILLEN
 
-ALUMNOS: Abigail Picone - Mauricio Pucheta - Marcela Villanueva - Astrid Luppi - Irina Pirles - Ariel Fernández
+            ALUMNOS: Abigail Picone - Mauricio Pucheta - Marcela Villanueva - Astrid Luppi - Irina Pirles - Ariel Fernández
