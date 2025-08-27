@@ -25,13 +25,10 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 * Añadir enlaces a las secciones internas 
 * Revisar formato y claridad
 
+
 # Estructura del sitio – AMMAIA
 
-<br><br>
-
 ## Vista Cliente (público / potenciales clientes)
-
-<br>
 
 ### Página de inicio (Home)
 1. Presentación de AMMAIA (hero con mensaje principal)
