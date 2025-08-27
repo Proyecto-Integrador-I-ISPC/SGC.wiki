@@ -22,7 +22,7 @@ El propósito de esta Wiki es centralizar la información técnica y organizativ
 ***
 
 <br> </br>
-# Responsabilidades del equipo
+## Responsabilidades del equipo
 <br> </br>
 
 <p><strong>Crear página principal de Documentación en la Wiki — Astrid Luppi</strong> </p>  
@@ -85,7 +85,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 ***
 
 
-# Plan de menú
+## Plan de menú
 
 * Inicio
 
@@ -100,7 +100,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 
 ***
 
-# Estructura del sitio
+## Estructura del sitio
 
 * Inicio: Página principal con bienvenida y presentación breve.
 
