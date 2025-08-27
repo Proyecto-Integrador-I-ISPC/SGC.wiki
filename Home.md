@@ -32,6 +32,7 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 * Añadir enlaces a las secciones internas 
 * Revisar formato y claridad
 
+<br> </br>
 <p><strong>Detallar la estructura del sitio en la Wiki — Mauricio Pucheta </strong> </p> 
 
 _Descripción:_ 
@@ -41,6 +42,7 @@ Redactar en la Wiki la estructura completa del sitio web del proyecto, incluyend
 * Definir jerarquía y relaciones entre secciones 
 * Incluir diagramas o esquemas si es necesario 
 
+<br> </br>
 <p><strong>Detallar el plan de menú en la Wiki — Irina Pirles</strong></p>
 
 _Descripción:_
@@ -49,6 +51,7 @@ Documentar en la Wiki el plan de menú del sitio web, indicando cómo se organiz
 * Crear esquema del menú principal 
 * Asegurar consistencia con la estructura del sitio 
 
+<br> </br>
 <p><strong>Detallar responsabilidades y roles de cada miembro en la Wiki — Abigail Picone  </strong> </p>
 
 _Descripción:_ 
@@ -58,6 +61,7 @@ Registrar en la Wiki las responsabilidades y roles de cada integrante del equipo
 * Asignar roles y responsabilidades 
 * Verificar que no haya duplicidad ni vacíos en las tareas 
 
+<br> </br>
 <p><strong>Configurar el título y subtítulo en WordPress — Marcela Villanueva </strong> </p>
 _Descripción:_ 
 Configurar el título del sitio y el subtítulo (descripción) en WordPress, asegurando que refleje correctamente el nombre del proyecto y su objetivo. 
@@ -67,6 +71,7 @@ Configurar el título del sitio y el subtítulo (descripción) en WordPress, ase
 * Configurar el subtítulo o descripción 
 * Verificar que se refleje correctamente en la página principal 
 
+<br> </br>
 <p><strong>Crear usuario administrador y contraseña en WordPress — Ariel Fernández </strong> </p>
 
 _Descripción:_
