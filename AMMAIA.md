@@ -66,9 +66,9 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 1. FAQ (preguntas frecuentes)
 2. Landing pages específicas (para campañas de marketing)
 
-<br><br><br>
+<br><br>
 
-#🧑🏽 | Vista Administrador (gestión interna de contenidos y operaciones)
+# Vista Administrador (gestión interna de contenidos y operaciones)
 
 ### Sección: Dashboard principal
 1. Resumen de métricas (visitas, leads, proyectos activos)
