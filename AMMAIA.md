@@ -32,13 +32,13 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 
 ### Página de inicio (Home)
 1. Presentación de AMMAIA (hero con mensaje principal)
-2. Servicios destacados``
+2. Servicios destacados
 3. Beneficios / valor diferencial
 4. CTA: “Solicitar asesoría” / “Contactarnos”
 
 ### Sección: Nosotros
 1. Quiénes somos (historia, misión, visión, valores)
-2. Equipo (perfil breve de consultores y especialistas)
+2. Equipo (perfil breve de consultores / especialistas)
 
 ### Sección: Servicios
 1. Desarrollo de software web (apps, integraciones, SaaS)
@@ -77,13 +77,13 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 3. Estado de proyectos
 
 ### Sección: Gestión de contenido
-1. “Servicios”: agregar, editar, eliminar servicios ofrecidos
-2. “Casos de éxito”: CRUD de proyectos y testimonios
-3. “Blog”: gestión de artículos (redactar, programar, publicar)
+1. Servicios: agregar, editar, eliminar servicios ofrecidos
+2. Casos de éxito: CRUD de proyectos y testimonios
+3. Blog: gestión de artículos (redactar, programar, publicar)
 
 ### Sección: Gestión de contactos
 1. Bandeja de mensajes recibidos vía formulario
-2. Respuestas rápidas o exportación de contactos a CRM
+2. Respuestas rápidas o exportación de contactos 
 
 ### Sección: Gestión de usuarios
 1. Administradores (roles, permisos)
