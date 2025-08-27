@@ -25,7 +25,7 @@ El propósito de esta Wiki es centralizar la información técnica y organizativ
 # Responsabilidades del equipo
 <br> </br>
 
-### 1. Crear página principal de Documentación en la Wiki — Astrid 
+<p><strong>Crear página principal de Documentación en la Wiki — Astrid Luppi</strong> </p>  
 
 _Descripción:_ 
 Crear la página principal de la documentación del proyecto en la Wiki de GitHub, que servirá como punto de inicio para toda la información del proyecto. Debe incluir enlaces a las secciones principales: estructura del sitio, plan de menú, roles y responsabilidades, y estándares de documentación. 
