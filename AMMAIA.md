@@ -26,7 +26,7 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 * Revisar formato y claridad
 
 <hr />
-## 🌐 Estructura del sitio – AMMAIA
+##  🌐 Estructura del sitio – AMMAIA
 <br><br><br>
 # 🧑🏽 | Vista Cliente (público / potenciales clientes)
 
