@@ -30,7 +30,6 @@ El propósito de esta Wiki es centralizar la información técnica y organizativ
 _Descripción:_ 
 Crear la página principal de la documentación del proyecto en la Wiki de GitHub, que servirá como punto de inicio para toda la información del proyecto. Debe incluir enlaces a las secciones principales: estructura del sitio, plan de menú, roles y responsabilidades, y estándares de documentación. 
 
-#### Checklist:
 * Crear página principal en la Wiki 
 * Incluir título y breve descripción del proyecto 
 * Añadir enlaces a las secciones internas 
@@ -41,7 +40,6 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 _Descripción:_ 
 Redactar en la Wiki la estructura completa del sitio web del proyecto, incluyendo páginas, secciones y jerarquía de navegación. Esto servirá de guía para el desarrollo y diseño del sitio. 
 
-#### Checklist:
 * Listar todas las páginas y secciones del sitio 
 * Definir jerarquía y relaciones entre secciones 
 * Incluir diagramas o esquemas si es necesario 
@@ -51,7 +49,6 @@ Redactar en la Wiki la estructura completa del sitio web del proyecto, incluyend
 _Descripción:_
 Documentar en la Wiki el plan de menú del sitio web, indicando cómo se organizarán los enlaces, menús principales, así como la navegación para el usuario. 
 
-#### Checklist:
 * Crear esquema del menú principal 
 * Asegurar consistencia con la estructura del sitio 
 
@@ -60,7 +57,6 @@ Documentar en la Wiki el plan de menú del sitio web, indicando cómo se organiz
 _Descripción:_ 
 Registrar en la Wiki las responsabilidades y roles de cada integrante del equipo, para que quede claro quién se encarga de cada tarea dentro del proyecto. 
 
-#### Checklist: 
 * Listar a todos los integrantes del equipo 
 * Asignar roles y responsabilidades 
 * Verificar que no haya duplicidad ni vacíos en las tareas 
@@ -69,7 +65,6 @@ Registrar en la Wiki las responsabilidades y roles de cada integrante del equipo
 _Descripción:_ 
 Configurar el título del sitio y el subtítulo (descripción) en WordPress, asegurando que refleje correctamente el nombre del proyecto y su objetivo. 
 
-#### Checklist:
 * Acceder al panel de administración de WordPress 
 * Configurar el título del sitio 
 * Configurar el subtítulo o descripción 
@@ -80,7 +75,6 @@ Configurar el título del sitio y el subtítulo (descripción) en WordPress, ase
 _Descripción:_
 Crear un usuario administrador en WordPress para el manejo completo del sitio, incluyendo configuración, contenido y roles de usuarios. 
 
-#### Checklist:
 * Crear nuevo usuario administrador en WordPress 
 * Configurar contraseña segura 
 * Verificar permisos de administrador 
