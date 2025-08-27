@@ -184,16 +184,58 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 ***
 <br> </br>
 ## Estructura del sitio
+<br> </br>
+## **Menú Principal**
 
-* Inicio: Página principal con bienvenida y presentación breve.
+Accesos clave que el usuario encontrará al ingresar a nuestra web, información ubicada en el **header**:
 
-* Nosotros: Misión, Visión, Nuestro equipo.
+**Menú principal:**
 
-* Servicios: Desarrollo web y Consultoría.
+* **Inicio**  
+  * Página principal  
+  * Bienvenida  
+  * Presentación breve de la empresa
+<br> </br>
+<br> </br>
+## **Sobre la empresa**
 
-* Proyectos: Portfolio AMAIA
+*Secciones necesarias para la comunicación con los usuarios, se accederá a estas cuatro opciones de menú desde el header, en una barra de menú.*
 
-* Contacto: formulario de contacto, redes sociales, correo electrónico.
+* **Nosotros**  
+  * Misión  
+  * Visión  
+  * Nuestro equipo  
+   * Quienes somos  
+     * Formación académica o CV  
+
+* **Servicios:**
+
+  *   Desarrollo web
+
+  *   Consultoría.
+<br> </br>
+* **Proyectos:**
+
+  * Portfolio AMMAIA con proyectos realizados
+<br> </br>
+
+* **Contacto:**
+
+  *   Formulario de contacto
+
+  *   Redes sociales
+
+  *   Correo electrónico
+<br> </br>
+<br> </br>
+## **Navegación Secundaria – Footer**
+
+*Enlaces legales o de apoyo. Se repite Contacto como refuerzo.*
+
+* Políticas de Privacidad  
+* Términos y Condiciones  
+* Contacto
+
 
 <br> </br>
 
