@@ -230,7 +230,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 <br> </br>
 ### **Navegación Secundaria – Footer**
 
-*Enlaces legales o de apoyo. Se repite Contacto como refuerzo.*
+*Enlaces legales o de apoyo. Se repite "Contacto" como refuerzo.*
 
 * Políticas de Privacidad  
 * Términos y Condiciones  
