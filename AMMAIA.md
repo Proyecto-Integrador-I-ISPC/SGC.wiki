@@ -94,7 +94,9 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 2. SEO (meta títulos, descripciones, keywords)
 3. Integraciones (Google Analytics, Pixel Meta, APIs externas)
 
-🌳 Jerarquía y relaciones (tipo árbol)
+<br><br>
+
+## Jerarquía y relaciones (tipo árbol)
 
 Cliente
  ├── Home
