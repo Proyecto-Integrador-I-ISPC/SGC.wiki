@@ -1,11 +1,4 @@
-> _Con la finalidad de evitar confusiones, nuestro grupo pasa a llamarse: AMMAIA DEVELOPERS y nuestro proyecto para la materia fullstack se llamará: AQUAMOVIL._
-> _Todos los integrantes del grupo están regulares en todas las materias._
-
-
-
 <img width="full" height="auto" alt="Gemini_Generated_Image_iarhd8iarhd8iarh" src="https://github.com/user-attachments/assets/c4960f5c-69af-49fd-985e-5ad2266c741d" />
-<br> </br>
-<h1>AMMAIA DEVELOPERS</h1>
 
 ***
 <br> </br>
