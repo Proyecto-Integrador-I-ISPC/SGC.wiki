@@ -183,7 +183,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 
 ***
 <br> </br>
-## Estructura del sitio
+## Esquema del menú principal
 <br> </br>
 ### **Menú Principal**
 
