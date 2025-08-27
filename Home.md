@@ -1,5 +1,5 @@
-_Con la finalidad de evitar confusiones, nuestro grupo pasa a llamarse: AMMAIA DEVELOPERS y nuestro proyecto para la materia fullstack se llamará: AQUAMOVIL._
-_Todos los integrantes del grupo están regulares en todas las materias._
+> _Con la finalidad de evitar confusiones, nuestro grupo pasa a llamarse: AMMAIA DEVELOPERS y nuestro proyecto para la materia fullstack se llamará: AQUAMOVIL._
+> _Todos los integrantes del grupo están regulares en todas las materias._
 
 
 
@@ -8,11 +8,9 @@ _Todos los integrantes del grupo están regulares en todas las materias._
 <h1>AMAIA DEVELOPERS</h1>
 
 ***
-
+<br> </br>
 ## Documentación oficial de AMMAIA DEVELOPERS 
 
-
-<br> </br>
 Este espacio reúne toda la información relacionada con el desarrollo de nuestros proyectos, una plataforma innovadora para la gestión de servicios de lavado de autos a domicilio.  
 
 El propósito de esta Wiki es centralizar la información técnica y organizativa, documentando de manera clara las decisiones, lineamientos y procesos que guían el desarrollo del proyecto.  
@@ -23,7 +21,6 @@ El propósito de esta Wiki es centralizar la información técnica y organizativ
 
 <br> </br>
 ## Responsabilidades del equipo
-<br> </br>
 
 <p><strong>Crear página principal de Documentación en la Wiki — Astrid Luppi</strong> </p>  
 
@@ -83,7 +80,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 
 
 ***
-
+<br> </br>
 
 ## Plan de menú
 
@@ -99,7 +96,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 
 
 ***
-
+<br> </br>
 ## Estructura del sitio
 
 * Inicio: Página principal con bienvenida y presentación breve.
@@ -112,5 +109,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 
 * Contacto: formulario de contacto, redes sociales, correo electrónico.
 
+<br> </br>
 
+***
 
