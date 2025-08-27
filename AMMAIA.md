@@ -25,15 +25,97 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 * Añadir enlaces a las secciones internas 
 * Revisar formato y claridad
 
-<br> </br>
-<p><strong>Detallar la estructura del sitio en la Wiki — Mauricio Pucheta </strong> </p> 
+<hr />
+## 🌐 Estructura del sitio – AMMAIA
+🧑🏽 | Vista Cliente (público / potenciales clientes)
 
-_Descripción:_ 
-Redactar en la Wiki la estructura completa del sitio web del proyecto, incluyendo páginas, secciones y jerarquía de navegación. Esto servirá de guía para el desarrollo y diseño del sitio. 
+### Página de inicio (Home)
+1. Presentación de AMMAIA (hero con mensaje principal)
+2. Servicios destacados``
+3. Beneficios / valor diferencial
+4. CTA: “Solicitar asesoría” / “Contactarnos”
 
-* Listar todas las páginas y secciones del sitio 
-* Definir jerarquía y relaciones entre secciones 
-* Incluir diagramas o esquemas si es necesario 
+### Sección: Nosotros
+1. Quiénes somos (historia, misión, visión, valores)
+2. Equipo (perfil breve de consultores y especialistas)
+
+### Sección: Servicios
+1. Desarrollo de software web (apps, integraciones, SaaS)
+2. Consultoría tecnológica
+3. Ciberseguridad y testing
+4. Desarrollo móvil
+5. Transformación digital / proyectos a medida
+
+### Sección: Casos de éxito / Portfolio
+1. Proyectos realizados (con descripción y tecnologías utilizadas)
+2. Testimonios de clientes
+
+### Sección: Blog / Novedades
+1. Artículos sobre tendencias tecnológicas
+2. Buenas prácticas en desarrollo y seguridad
+3. Noticias de la consultora
+
+### Sección: Contacto
+1. Formulario de contacto
+2. WhatsApp / Email directo
+3. Ubicación
+4. Redes sociales
+
+### Sección: Otras funcionalidades como
+1. FAQ (preguntas frecuentes)
+2. Landing pages específicas (para campañas de marketing)
+
+🧑🏽 | Vista Administrador (gestión interna de contenidos y operaciones)
+
+### Sección: Dashboard principal
+1. Resumen de métricas (visitas, leads, proyectos activos)
+2. Últimos contactos recibidos
+3. Estado de proyectos
+
+### Sección: Gestión de contenido
+1. “Servicios”: agregar, editar, eliminar servicios ofrecidos
+2. “Casos de éxito”: CRUD de proyectos y testimonios
+3. “Blog”: gestión de artículos (redactar, programar, publicar)
+
+### Sección: Gestión de contactos
+1. Bandeja de mensajes recibidos vía formulario
+2. Respuestas rápidas o exportación de contactos a CRM
+
+### Sección: Gestión de usuarios
+1. Administradores (roles, permisos)
+2. Clientes (registro en campañas o descargas)
+
+### Sección: Configuración del sitio
+1. Datos de la empresa (nombre, descripción, redes sociales, colores de la marca, logo)
+2. SEO (meta títulos, descripciones, keywords)
+3. Integraciones (Google Analytics, Pixel Meta, APIs externas)
+
+🌳 Jerarquía y relaciones (tipo árbol)
+
+Cliente
+ ├── Home
+ ├── Nosotros
+ ├── Servicios
+ │     ├── Desarrollo web
+ │     ├── Consultoría
+ │     ├── Ciberseguridad
+ │     ├── Desarrollo móvil
+ │     └── Transformación digital
+ ├── Casos de éxito
+ ├── Blog
+ ├── Contacto
+ └── FAQ
+
+Administrador
+ ├── Dashboard
+ ├── Gestión de contenido
+ │     ├── Servicios
+ │     ├── Casos de éxito
+ │     └── Blog
+ ├── Gestión de contactos
+ ├── Gestión de usuarios
+ └── Configuración
+
 
 <br> </br>
 <p><strong>Detallar el plan de menú en la Wiki — Irina Pirles</strong></p>
