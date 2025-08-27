@@ -185,7 +185,7 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 <br> </br>
 ## Estructura del sitio
 <br> </br>
-## **Menú Principal**
+# **Menú Principal**
 
 Accesos clave que el usuario encontrará al ingresar a nuestra web, información ubicada en el **header**:
 
@@ -228,7 +228,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
   *   Correo electrónico
 <br> </br>
 <br> </br>
-## **Navegación Secundaria – Footer**
+# **Navegación Secundaria – Footer**
 
 *Enlaces legales o de apoyo. Se repite Contacto como refuerzo.*
 
