@@ -9,9 +9,8 @@ _Todos los integrantes del grupo están regulares en todas las materias._
 
 ***
 
-
-
 ## Documentación oficial de AMMAIA DEVELOPERS 
+
 
 <br> </br>
 Este espacio reúne toda la información relacionada con el desarrollo de nuestros proyectos, una plataforma innovadora para la gestión de servicios de lavado de autos a domicilio.  
@@ -19,8 +18,12 @@ Este espacio reúne toda la información relacionada con el desarrollo de nuestr
 El propósito de esta Wiki es centralizar la información técnica y organizativa, documentando de manera clara las decisiones, lineamientos y procesos que guían el desarrollo del proyecto.  
 
 
-
+<br> </br>
 ***
+
+<br> </br>
+# Responsabilidades del equipo
+<br> </br>
 
 ### 1. Crear página principal de Documentación en la Wiki — Astrid 
 
@@ -57,7 +60,7 @@ Documentar en la Wiki el plan de menú del sitio web, indicando cómo se organiz
 _Descripción:_ 
 Registrar en la Wiki las responsabilidades y roles de cada integrante del equipo, para que quede claro quién se encarga de cada tarea dentro del proyecto. 
 
-### Checklist: 
+#### Checklist: 
 * Listar a todos los integrantes del equipo 
 * Asignar roles y responsabilidades 
 * Verificar que no haya duplicidad ni vacíos en las tareas 
@@ -97,17 +100,17 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 ***
 
 
-## # **Plan de menú: **
+# Plan de menú:
 
-Inicio
+* Inicio
 
-Nosotros  (misión - visión - desarrolladores con CV)
+* Nosotros
 
-Servicios 
+* Servicios 
 
-Proyectos (aquamovil)
+* Proyectos
 
-Contacto (mail crearemos uno para el sitio - teléfonos) 
+* Contacto
 
 
 
