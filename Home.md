@@ -88,19 +88,10 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 * Compartir documento con la contraseña a compañeros y correo institucional
 
 
-
-
-
-
-
-
-
-
-
 ***
 
 
-# Plan de menú:
+# Plan de menú
 
 * Inicio
 
@@ -112,6 +103,20 @@ Crear un usuario administrador en WordPress para el manejo completo del sitio, i
 
 * Contacto
 
+
+***
+
+# Estructura del sitio
+
+* Inicio: Página principal con bienvenida y presentación breve.
+
+* Nosotros: Misión, Visión, Nuestro equipo.
+
+* Servicios: Desarrollo web y Consultoría.
+
+* Proyectos: Portfolio AMAIA
+
+* Contacto: formulario de contacto, redes sociales, correo electrónico.
 
 
 
