@@ -27,7 +27,8 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 
 <hr />
 ## 🌐 Estructura del sitio – AMMAIA
-🧑🏽 | Vista Cliente (público / potenciales clientes)
+<br><br><br>
+# 🧑🏽 | Vista Cliente (público / potenciales clientes)
 
 ### Página de inicio (Home)
 1. Presentación de AMMAIA (hero con mensaje principal)
@@ -65,7 +66,9 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 1. FAQ (preguntas frecuentes)
 2. Landing pages específicas (para campañas de marketing)
 
-🧑🏽 | Vista Administrador (gestión interna de contenidos y operaciones)
+<br><br><br>
+
+#🧑🏽 | Vista Administrador (gestión interna de contenidos y operaciones)
 
 ### Sección: Dashboard principal
 1. Resumen de métricas (visitas, leads, proyectos activos)
