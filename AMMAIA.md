@@ -15,69 +15,15 @@ El propósito de esta Wiki es centralizar la información técnica y organizativ
 <br> </br>
 ## Responsabilidades del equipo
 
-<p><strong>Crear página principal de Documentación en la Wiki — Astrid Luppi</strong> </p>  
 
-_Descripción:_ 
-Crear la página principal de la documentación del proyecto en la Wiki de GitHub, que servirá como punto de inicio para toda la información del proyecto. Debe incluir enlaces a las secciones principales: estructura del sitio, plan de menú, roles y responsabilidades, y estándares de documentación. 
+Para el proyecto, el equipo se organizó en **3 roles principales**, con **2 integrantes en cada rol**:
 
-* Crear página principal en la Wiki 
-* Incluir título y breve descripción del proyecto 
-* Añadir enlaces a las secciones internas 
-* Revisar formato y claridad
+| Rol | Integrantes | Responsabilidades |
+|-----|------------|-----------------|
+| **Diseño y apariencia** | Astrid Luppi y Abigail Picone | Personalizar la apariencia del sitio: elegir colores, fuentes y estilos; diseñar banners e imágenes; asegurarse de que el sitio sea atractivo y ordenado. |
+| **Contenido y organización** | Ariel Fernández y Marcela VIllanueva | Redactar textos claros y coherentes para páginas y entradas; organizar la información en secciones; revisar ortografía y claridad del contenido. |
+| **Control de calidad y navegación** | Irina Pirles y Mauricio Pucheta | Probar que enlaces, botones y menús funcionen correctamente; verificar que el sitio se vea bien en distintos dispositivos; mantener la estructura de navegación clara para los visitantes. |
 
-
-<br> </br>
-<p><strong>Detallar la estructura del sitio en la Wiki — Mauricio Pucheta</strong></p>
-
-_Descripción:_
-Redactar en la Wiki la estructura completa del sitio web del proyecto, incluyendo páginas, secciones y jerarquía de navegación. Esto servirá de guía para el desarrollo y diseño del sitio.
-
-* Listar todas las páginas y secciones del sitio
-* Definir jerarquía y relaciones entre secciones
-* Incluir diagramas o esquemas si es necesario 
-
-
-
-<br> </br>
-<p><strong>Detallar el plan de menú en la Wiki — Irina Pirles</strong></p>
-
-_Descripción:_
-Documentar en la Wiki el plan de menú del sitio web, indicando cómo se organizarán los enlaces, menús principales, así como la navegación para el usuario. 
-
-* Crear esquema del menú principal 
-* Asegurar consistencia con la estructura del sitio 
-
-<br> </br>
-<p><strong>Detallar responsabilidades y roles de cada miembro en la Wiki — Abigail Picone  </strong> </p>
-
-_Descripción:_ 
-Registrar en la Wiki las responsabilidades y roles de cada integrante del equipo, para que quede claro quién se encarga de cada tarea dentro del proyecto. 
-
-* Listar a todos los integrantes del equipo 
-* Asignar roles y responsabilidades 
-* Verificar que no haya duplicidad ni vacíos en las tareas 
-
-<br> </br>
-<p><strong>Configurar el título y subtítulo en WordPress — Marcela Villanueva </strong> </p>
-_Descripción:_ 
-Configurar el título del sitio y el subtítulo (descripción) en WordPress, asegurando que refleje correctamente el nombre del proyecto y su objetivo. 
-
-* Acceder al panel de administración de WordPress 
-* Configurar el título del sitio 
-* Configurar el subtítulo o descripción 
-* Verificar que se refleje correctamente en la página principal 
-
-<br> </br>
-<p><strong>Crear usuario administrador y contraseña en WordPress — Ariel Fernández </strong> </p>
-
-_Descripción:_
-Crear un usuario administrador en WordPress para el manejo completo del sitio, incluyendo configuración, contenido y roles de usuarios. 
-
-* Crear nuevo usuario administrador en WordPress 
-* Configurar contraseña segura 
-* Verificar permisos de administrador 
-* Registrar usuario y contraseña en documento seguro 
-* Compartir documento con la contraseña a compañeros y correo institucional
 
 
 ***
