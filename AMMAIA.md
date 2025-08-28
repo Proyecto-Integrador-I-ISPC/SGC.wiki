@@ -28,6 +28,7 @@ Crear la página principal de la documentación del proyecto en la Wiki de GitHu
 
 <br> </br>
 <p><strong>Detallar la estructura del sitio en la Wiki — Mauricio Pucheta</strong></p>
+
 _Descripción:_
 Redactar en la Wiki la estructura completa del sitio web del proyecto, incluyendo páginas, secciones y jerarquía de navegación. Esto servirá de guía para el desarrollo y diseño del sitio.
 
