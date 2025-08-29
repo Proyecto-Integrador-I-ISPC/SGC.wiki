@@ -112,6 +112,6 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Astrid Luppi          | Diseño y apariencia               | [Ver documento](https://docs.google.com/document/d/1NAtZqndoo3QWFg55V_tbWQbievB13YxHIPJxDgNr_Eo/edit?usp=sharing) |
 | Abigail Picone        | Diseño y apariencia               | [Ver documento](https://drive.google.com/file/d/1B2M_1c_do19NU9fern2Br_9CkR62AsdS/view?usp=sharing) |
 | Ariel Fernández       | Contenido y organización          | [Ver documento](https://drive.google.com/drive/folders/100CoYoHaa3FqFQMPFsrVBO9l_M_9veXK?usp=sharing) |
-| Marcela Villanueva    | Contenido y organización          | [Ver documento](https://drive.google.com/...) |
-| Irina Pirles          | Control de calidad y navegación   | [Ver documento] https://docs.google.com/document/d/1tr73_EL8EGAreBuV6ughANE-FaR3DI4qAygxauLEGjc/edit?tab=t.0(https://docs.google.com/document/d/1hkO89TEJwWscsW0a509ODVuo0F1aOOBk88Yl4x8ZVzQ/edit?usp=sharing) |
+| Marcela Villanueva    | Contenido y organización          | [Ver documento](https://docs.google.com/document/d/1tr73_EL8EGAreBuV6ughANE-FaR3DI4qAygxauLEGjc/edit?tab=t.0)
+| Irina Pirles          | Control de calidad y navegación   | [Ver documento] (https://docs.google.com/document/d/1hkO89TEJwWscsW0a509ODVuo0F1aOOBk88Yl4x8ZVzQ/edit?tab=t.0)  
 | Mauricio Pucheta      | Control de calidad y navegación   | [Ver documento](https://drive.google.com/file/d/1OyLis2aWC9tGn59L5u7ZLZOemOZ0-D_Z/view?usp=sharing) |
