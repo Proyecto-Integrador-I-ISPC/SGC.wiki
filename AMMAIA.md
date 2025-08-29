@@ -109,7 +109,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 
 | Integrante            | Rol asignado                      | Link al documento de Drive |
 |-----------------------|-----------------------------------|----------------------------|
-| Astrid Luppi          | Diseño y apariencia               | [Ver documento](https://drive.google.com/...) |
+| Astrid Luppi          | Diseño y apariencia               | [Ver documento](https://docs.google.com/document/d/1NAtZqndoo3QWFg55V_tbWQbievB13YxHIPJxDgNr_Eo/edit?usp=sharing) |
 | Abigail Picone        | Diseño y apariencia               | [Ver documento](https://drive.google.com/...) |
 | Ariel Fernández       | Contenido y organización          | [Ver documento](https://drive.google.com/drive/folders/100CoYoHaa3FqFQMPFsrVBO9l_M_9veXK?usp=sharing) |
 | Marcela Villanueva    | Contenido y organización          | [Ver documento](https://drive.google.com/...) |
