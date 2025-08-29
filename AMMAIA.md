@@ -111,7 +111,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 |-----------------------|-----------------------------------|----------------------------|
 | Astrid Luppi          | Diseño y apariencia               | [Ver documento](https://drive.google.com/...) |
 | Abigail Picone        | Diseño y apariencia               | [Ver documento](https://drive.google.com/...) |
-| Ariel Fernández       | Contenido y organización          | [Ver documento](https://drive.google.com/...) |
+| Ariel Fernández       | Contenido y organización          | [Ver documento](https://drive.google.com/drive/folders/100CoYoHaa3FqFQMPFsrVBO9l_M_9veXK?usp=sharing) |
 | Marcela Villanueva    | Contenido y organización          | [Ver documento](https://drive.google.com/...) |
 | Irina Pirles          | Control de calidad y navegación   | [Ver documento](https://drive.google.com/...) |
 | Mauricio Pucheta      | Control de calidad y navegación   | [Ver documento](https://drive.google.com/...) |
