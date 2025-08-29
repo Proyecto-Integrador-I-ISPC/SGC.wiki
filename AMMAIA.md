@@ -113,5 +113,5 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Abigail Picone        | Diseño y apariencia               | [Ver documento](https://drive.google.com/...) |
 | Ariel Fernández       | Contenido y organización          | [Ver documento](https://drive.google.com/drive/folders/100CoYoHaa3FqFQMPFsrVBO9l_M_9veXK?usp=sharing) |
 | Marcela Villanueva    | Contenido y organización          | [Ver documento](https://drive.google.com/...) |
-| Irina Pirles          | Control de calidad y navegación   | [Ver documento](https://drive.google.com/...) |
+| Irina Pirles          | Control de calidad y navegación   | [Ver documento](https://docs.google.com/document/d/1hkO89TEJwWscsW0a509ODVuo0F1aOOBk88Yl4x8ZVzQ/edit?usp=sharing) |
 | Mauricio Pucheta      | Control de calidad y navegación   | [Ver documento](https://drive.google.com/file/d/1OyLis2aWC9tGn59L5u7ZLZOemOZ0-D_Z/view?usp=sharing) |
