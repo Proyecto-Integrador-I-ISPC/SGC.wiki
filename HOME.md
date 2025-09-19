@@ -126,6 +126,6 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Ariel Fernández       | afernandez            | Diseño                            | [Ver documento](https://drive.google.com/drive/folders/1khkqvd2ovpQU9-ApHw19O2zTWoJnoN86?usp=sharing) |
 | Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento](https://docs.google.com/document/d/1lQdfLDXwND-mQMGPmcI-5C6sDVG26eMJDqf3u-B7LoI/edit?tab=t.0) |
 | Irina Pirles          | ipirles               | Diseño                            | [Ver documento](https://docs.google.com/document/d/1IO8pW9kLXxmX25IVZk44iGm84--gl912JXOG37XDQUE/edit?usp=sharing) |
-| Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
+| Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento](https://docs.google.com/document/d/1UhgQ4scb9HviV1BD5-o07CgzlFdnW57b/edit?usp=drive_link&ouid=115075632226946914130&rtpof=true&sd=true) |
 
 ### - [Video del Sitio Web](https://drive.google.com/file/d/1PqCVQv6ShNN-Boh73Drl2_U8CpPHmryM/view?usp=sharing) 
