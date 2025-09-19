@@ -106,6 +106,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 
 ## Capturas individuales por integrante
 
+### Sprint 0
 
 | Integrante            | Rol asignado                      | Link al documento de Drive |
 |-----------------------|-----------------------------------|----------------------------|
@@ -115,3 +116,15 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Marcela Villanueva    | Contenido y organización          | [Ver documento](https://docs.google.com/document/d/1tr73_EL8EGAreBuV6ughANE-FaR3DI4qAygxauLEGjc/edit?tab=t.0)
 |Irina Pirles          | Control de calidad y navegación   | [Ver documento](https://docs.google.com/document/d/1hkO89TEJwWscsW0a509ODVuo0F1aOOBk88Yl4x8ZVzQ/edit?tab=t.0)
 | Mauricio Pucheta      | Control de calidad y navegación   | [Ver documento](https://drive.google.com/file/d/1OyLis2aWC9tGn59L5u7ZLZOemOZ0-D_Z/view?usp=sharing) |
+
+### Sprint 1
+
+| Integrante            | Usuario (WordPress)   | Rol asignado                      | Link al documento de Drive |
+|-----------------------|-----------------------|-----------------------------------|----------------------------|
+| Astrid Luppi          | aluppi                | Diseño                            | [Ver documento]() |
+| Abigail Picone        | apicone               | Diseño                            | [Ver documento]() |
+| Ariel Fernández       | afernandez            | Diseño                            | [Ver documento]() |
+| Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento]() |
+| Irina Pirles          | ipirles               | Diseño                            | [Ver documento]() |
+| Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
+| Administrador         | admin                 |                                   | [Ver documento con los datos de acceso](https://docs.google.com/document/d/1JX5mqhlFzIsS2ILUN5x75M-_YA1bQ6J9EtnwnP1k0XU/edit?usp=sharing) |
