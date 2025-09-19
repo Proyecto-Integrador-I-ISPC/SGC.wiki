@@ -123,7 +123,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 |-----------------------|-----------------------|-----------------------------------|----------------------------|
 | Astrid Luppi          | aluppi                | Diseño                            | [Ver documento]() |
 | Abigail Picone        | apicone               | Diseño                            | [Ver documento](https://drive.google.com/file/d/1r-id6KCeMTrRqdh6PZGDMMCXwAu4_tb5/view?usp=sharing) |
-| Ariel Fernández       | afernandez            | Diseño                            | [Ver documento]() |
+| Ariel Fernández       | afernandez            | Diseño                            | [Ver documento](https://drive.google.com/drive/folders/1khkqvd2ovpQU9-ApHw19O2zTWoJnoN86?usp=sharing) |
 | Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento]() |
 | Irina Pirles          | ipirles               | Diseño                            | [Ver documento]() |
 | Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
