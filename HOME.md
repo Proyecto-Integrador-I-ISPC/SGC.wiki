@@ -124,7 +124,8 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Astrid Luppi          | aluppi                | Diseño                            | [Ver documento](https://docs.google.com/document/d/12982EAJPyJs8mPHCyX3NW7A3APUaigCtFeDF2nK3Cyk/edit?usp=sharing) |
 | Abigail Picone        | apicone               | Diseño                            | [Ver documento](https://drive.google.com/file/d/1r-id6KCeMTrRqdh6PZGDMMCXwAu4_tb5/view?usp=sharing) |
 | Ariel Fernández       | afernandez            | Diseño                            | [Ver documento](https://drive.google.com/drive/folders/1khkqvd2ovpQU9-ApHw19O2zTWoJnoN86?usp=sharing) |
-| Marcela Villanueva    | mvillanueva           | Diseño                            | [[Ver documento]](https://docs.google.com/document/d/1lQdfLDXwND-mQMGPmcI-5C6sDVG26eMJDqf3u-B7LoI/edit?tab=t.0)() |
+| Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento](https://docs.google.com/document/d/1lQdfLDXwND-mQMGPmcI-5C6sDVG26eMJDqf3u-B7LoI/edit?tab=t.0) |
 | Irina Pirles          | ipirles               | Diseño                            | [Ver documento](https://docs.google.com/document/d/1IO8pW9kLXxmX25IVZk44iGm84--gl912JXOG37XDQUE/edit?usp=sharing) |
 | Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
-| Administrador         | admin                 |                                   | [Ver documento con los datos de acceso](https://docs.google.com/document/d/1JX5mqhlFzIsS2ILUN5x75M-_YA1bQ6J9EtnwnP1k0XU/edit?usp=sharing) |
+
+### - [Video del Sitio Web](https://drive.google.com/file/d/1PqCVQv6ShNN-Boh73Drl2_U8CpPHmryM/view?usp=sharing) 
