@@ -129,3 +129,14 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento](https://docs.google.com/document/d/1UhgQ4scb9HviV1BD5-o07CgzlFdnW57b/edit?usp=drive_link&ouid=115075632226946914130&rtpof=true&sd=true) |
 
 ### - [Video del Sitio Web](https://drive.google.com/file/d/1PqCVQv6ShNN-Boh73Drl2_U8CpPHmryM/view?usp=sharing) 
+
+### Sprint 2
+
+| Integrante            | Usuario (WordPress)   | Rol asignado                      | Link al documento de Drive |
+|-----------------------|-----------------------|-----------------------------------|----------------------------|
+| Astrid Luppi          | aluppi                | Diseño                            | [Ver documento]() |
+| Abigail Picone        | apicone               | Diseño                            | [Ver documento]() |
+| Ariel Fernández       | afernandez            | Diseño                            | [Ver documento]() |
+| Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento]() |
+| Irina Pirles          | ipirles               | Diseño                            | [Ver documento]() |
+| Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
