@@ -134,7 +134,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 
 | Integrante            | Usuario (WordPress)   | Rol asignado                      | Link al documento de Drive |
 |-----------------------|-----------------------|-----------------------------------|----------------------------|
-| Astrid Luppi          | aluppi                | Diseño                            | [Ver documento]() |
+| Astrid Luppi          | aluppi                | Diseño                            | [Ver documento](https://docs.google.com/document/d/1fbUPQvQSKy62NCm5HaQiV0FGEkbfAVqt80ZjI---3Vk/edit?usp=sharing) |
 | Abigail Picone        | apicone               | Diseño                            | [Ver documento](https://drive.google.com/file/d/1AiYRbb6ZnwAh44lXJt23l_n6UrRppZyw/view?usp=sharing) |
 | Ariel Fernández       | afernandez            | Diseño                            | [Ver documento]() |
 | Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento](https://docs.google.com/document/d/1qi47FVb83ZvP6Efqu4a_Yi0DbqUeaouoRco4yIBFTtg/edit?tab=t.0)
