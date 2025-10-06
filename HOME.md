@@ -8,6 +8,8 @@ Este espacio reúne toda la información relacionada con el desarrollo de nuestr
 
 El propósito de esta Wiki es centralizar la información técnica y organizativa, documentando de manera clara las decisiones, lineamientos y procesos que guían el desarrollo del proyecto.  
 
+- [Documento ABP](https://drive.google.com/file/d/1cDf-VXpJmUZ14hNSxmW63dYGbaqPQHwD/view?usp=sharing)
+- [Poster](https://drive.google.com/file/d/1x8ZSelZAcsX8DbHKaBz0LKrDDQ2Lsjoa/view?usp=sharing)
 
 <br> </br>
 ***
