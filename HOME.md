@@ -138,5 +138,5 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Abigail Picone        | apicone               | Diseño                            | [Ver documento](https://drive.google.com/file/d/1AiYRbb6ZnwAh44lXJt23l_n6UrRppZyw/view?usp=sharing) |
 | Ariel Fernández       | afernandez            | Diseño                            | [Ver documento]() |
 | Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento]() |
-| Irina Pirles          | ipirles               | Diseño                            | [Ver documento]() |
+| Irina Pirles          | ipirles               | Diseño                            | [Ver documento](https://docs.google.com/document/d/1CeOTHZECAs4hrlSdYTnHoaHBOuh-22FmzC1CLH_z6r4/edit?usp=sharing) |
 | Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
