@@ -128,7 +128,7 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Irina Pirles          | ipirles               | Diseño                            | [Ver documento](https://docs.google.com/document/d/1IO8pW9kLXxmX25IVZk44iGm84--gl912JXOG37XDQUE/edit?usp=sharing) |
 | Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento](https://docs.google.com/document/d/1UhgQ4scb9HviV1BD5-o07CgzlFdnW57b/edit?usp=drive_link&ouid=115075632226946914130&rtpof=true&sd=true) |
 
-### - [Video del Sitio Web](https://drive.google.com/file/d/1PqCVQv6ShNN-Boh73Drl2_U8CpPHmryM/view?usp=sharing) 
+### - [Video del Sitio Web - Finalizado el Sprint 1](https://drive.google.com/file/d/1PqCVQv6ShNN-Boh73Drl2_U8CpPHmryM/view?usp=sharing) 
 
 ### Sprint 2
 
@@ -140,3 +140,5 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento](https://docs.google.com/document/d/1qi47FVb83ZvP6Efqu4a_Yi0DbqUeaouoRco4yIBFTtg/edit?tab=t.0)
 | Irina Pirles          | ipirles               | Diseño                            | [Ver documento](https://docs.google.com/document/d/1CeOTHZECAs4hrlSdYTnHoaHBOuh-22FmzC1CLH_z6r4/edit?usp=sharing) |
 | Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento]() |
+
+### - [Video del Sitio Web - Finalizado el Sprint 2]() 
