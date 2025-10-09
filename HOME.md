@@ -141,6 +141,6 @@ Accesos clave que el usuario encontrará al ingresar a nuestra web, información
 | Ariel Fernández       | afernandez            | Diseño                            | [Ver documento]() |
 | Marcela Villanueva    | mvillanueva           | Diseño                            | [Ver documento](https://docs.google.com/document/d/1qi47FVb83ZvP6Efqu4a_Yi0DbqUeaouoRco4yIBFTtg/edit?tab=t.0)
 | Irina Pirles          | ipirles               | Diseño                            | [Ver documento](https://docs.google.com/document/d/1CeOTHZECAs4hrlSdYTnHoaHBOuh-22FmzC1CLH_z6r4/edit?usp=sharing) |
-| Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento](https://docs.google.com/document/d/1-1Ni_zNdKh0BulDOWTDzZiRE4nWzLqF2/edit?usp=drive_link&ouid=115075632226946914130&rtpof=true&sd=true) |
+| Mauricio Pucheta      | mpucheta              | Diseño                            | [Ver documento](https://docs.google.com/document/d/14PGEYqX11oLpTwwWUduDBAf5ZUhNjouQ/edit?usp=drive_link&ouid=115075632226946914130&rtpof=true&sd=true) |
 
 ### - [Video del Sitio Web - Finalizado el Sprint 2](https://drive.google.com/file/d/1N6r7HlAVMeY3aoHH4nVgtQvqDzOwQ2JS/view?usp=sharing) 
